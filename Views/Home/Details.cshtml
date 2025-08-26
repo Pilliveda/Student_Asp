@@ -1,0 +1,27 @@
+@model MVCDemo1.Models.Student
+@using Microsoft.AspNetCore.Mvc.ModelBinding
+
+<h2>Student Details</h2>
+
+<table border="1" cellpadding="5">
+    <tr>
+        <td>Student ID:</td>
+        <td>@Model.ID</td>
+    </tr>
+    <tr>
+        <td>Name:</td>
+        <td>@Model.Name</td>
+    </tr>
+    <tr>
+        <td>Gender:</td>
+        <td>@Model.Gender</td>
+    </tr>
+    <tr>
+        <td>Branch:</td>
+        <td>@Model.Branch</td>
+    </tr>
+    <tr>
+        <td>Session:</td>
+        <td>@Model.Session</td>
+    </tr>
+</table>

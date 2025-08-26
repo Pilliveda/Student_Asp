@@ -1,0 +1,22 @@
+@model List<MVCDemo1.Models.Student>
+
+<h2>All Students</h2>
+<table border="1" cellpadding="5">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Gender</th>
+        <th>Branch</th>
+        <th>Session</th>
+    </tr>
+    @foreach (var stu in Model)
+    {
+        <tr>
+            <td>@stu.ID</td>
+            <td>@stu.Name</td>
+            <td>@stu.Gender</td>
+            <td>@stu.Branch</td>
+            <td>@stu.Session</td>
+        </tr>
+    }
+</table>
